@@ -32,7 +32,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick, onContactClick }) =>
 
   const handleDownloadCV = () => {
     const link = document.createElement('a');
-    link.href = '/cv_fadli_santoso.pdf';
+    link.href = `${import.meta.env.BASE_URL}cv_fadli_santoso.pdf`;
     link.download = 'CV_Fadli_Santoso.pdf';
     document.body.appendChild(link);
     link.click();
@@ -166,7 +166,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreClick, onContactClick }) =>
                 {/* Profile Image Banner */}
                 <div className="relative aspect-square rounded-2xl overflow-hidden bg-black/40 border border-white/10 group mb-6">
                   <img
-                    src="/avatar_fadli.jpg"
+                    src={`${import.meta.env.BASE_URL}avatar_fadli.jpg`}
                     alt={PROFILE_INFO.name}
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 filter brightness-95"
                     referrerPolicy="no-referrer"
