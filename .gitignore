@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvsca
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary agent/IDE files
+.gemini/
+.agents/
+temp/
+scratch/
+task.md
+walkthrough.md
+implementation_plan.md
+COVER_LETTER_FADLI_SANTOSO.md
+PORTFOLIO_FADLI_SANTOSO.md
+ONLINE_PROFILE_OPTIMIZATION_GUIDE.md
+cover_letter_spec.json
+portfolio_spec.json
